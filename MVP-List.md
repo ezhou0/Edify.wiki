@@ -1,5 +1,4 @@
 # **MVP List**
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
 
 Edify, a Spotify clone, is a music listening application that allows users to create and share playlists, follow other users, and search for users, songs and playlists.
 
