@@ -3,3 +3,7 @@ Welcome to the Edify wiki!
 # **Edify Design Documents**
 
 * [MVP List](https://github.com/ezhou0/Edify/wiki/MVP-List)
+* [Sample State](https://github.com/ezhou0/Edify/wiki/Sample-State)
+* [Schema](https://github.com/ezhou0/Edify/wiki/Schema)
+* [Front End and Components](https://github.com/ezhou0/Edify/wiki/Front-End-and-Components)
+* [Backend](https://github.com/ezhou0/Edify/wiki/Backend)
