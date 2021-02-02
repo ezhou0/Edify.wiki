@@ -13,8 +13,8 @@
 | updated_at | datetime	| not null |
 
 
-add index for email, unique true
-add index for session token, unique true
+* add index for email, unique true
+* add index for session token, unique true
 ***
 ### `Artists`
 ***
@@ -22,8 +22,9 @@ add index for session token, unique true
 | --- | --- | --- |
 |id | integer | not null, primary key |
 | description | text | not null |
-has many Albums
-has many Songs
+
+* has many Albums
+* has many Songs
 ***
 ### `Song`
 ***
@@ -34,9 +35,10 @@ has many Songs
 | album_id | integer | not null, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-belongs to Album
-belongs to Artist through Album
-add index for artist_id
+
+* belongs to Album
+* belongs to Artist through Album
+* add index for artist_id
 ***
 ### `Album`
 ***
@@ -49,9 +51,10 @@ add index for artist_id
 | description |text |not null |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
-belongs to Artist
-has many Songs
-add index for album_name
+
+* belongs to Artist
+* has many Songs
+* add index for album_name
 ***
 ### `Follows`
 ***
@@ -59,7 +62,8 @@ add index for album_name
 | --- | --- | --- |
 | id |integer | not null, primary key |
 | user_id |integer | not null,foreign key|
-belongs to user
+
+* belongs to user
 
 
 
