@@ -55,15 +55,7 @@
 * belongs to Artist
 * has many Songs
 * add index for album_name
-***
-### `Follows`
-***
-| Column name | Data type| Description |
-| --- | --- | --- |
-| id |integer | not null, primary key |
-| user_id |integer | not null,foreign key|
 
-* belongs to user
 
 
 
