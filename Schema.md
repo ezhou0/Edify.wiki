@@ -56,6 +56,23 @@
 * has many Songs
 * add index for album_name
 
+***
+### `Playlists`
+***
+| Column name | Data type| Description |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| name	| string |not null |
+| author_id | string |not null, unique |
+
+| created_at | datetime	| not null |
+| updated_at | datetime	| not null |
+
+
+* add index for name
+* add index for author_id
+
+
 
 
 
