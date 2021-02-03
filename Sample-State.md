@@ -92,7 +92,8 @@
       },
       errors: {
         login: ["Incorrect username/password combination"],
-        playlistCreation: [""Invalid name"]
+        playlistCreation: ["Invalid name"]
+        searchBar: ["no matches"]
       },
       session: { currentUserId: 25 }
     }
