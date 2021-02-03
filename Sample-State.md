@@ -1,21 +1,22 @@
-{
-  entities: {
-    playlists: {
-      1: {
-        id: 1,
-        name: "happy songs",
-        authorId: 11,
-      },
-      2: {
-        id: 2,
-        body: "sad songs :(",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "top hits whaddup",
-        authorId: 11,
-      }
+{  
+    entities: {
+
+        playlists: {
+          1: {
+            id: 1,
+            name: "happy songs",
+            authorId: 11,
+          },
+          2: {
+            id: 2,
+            body: "sad songs :(",
+            authorId: 25,
+          },
+          3: {
+            id: 3,
+            body: "top hits whaddup",
+            authorId: 11,
+          }
     },
     users: {
       11: {
@@ -94,4 +95,32 @@
     playlistCreation: [""Invalid name"]
   },
   session: { currentUserId: 25 }
+}
+
+{
+    entities: {
+        authors : { byId : {}, allIds : [] },
+        books : { byId : {}, allIds : [] },
+        authorBook : {
+            byId : {
+                1 : {
+                    id : 1,
+                    authorId : 5,
+                    bookId : 22
+                },
+                2 : {
+                    id : 2,
+                    authorId : 5,
+                    bookId : 15,
+                },
+                3 : {
+                    id : 3,
+                    authorId : 42,
+                    bookId : 12
+                }
+            },
+            allIds : [1, 2, 3]
+
+        }
+    }
 }
