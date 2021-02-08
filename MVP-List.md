@@ -21,7 +21,6 @@ Edify, a Spotify clone, is a music listening application that allows users to cr
 ## 6. Song Play Bar (1 day)
 * plays song even through switching pages
 * persists on refresh
-* Logged in users can follow users/playlists/artists
 ## 7. Production README
 **BONUS** 
 ## 8. Follows (1 days)
