@@ -14,7 +14,7 @@ Edify, a Spotify clone, is a music listening application that allows users to cr
 ## 4. Playlists (2 days)
 * Logged in users can create playlists
 * Users can view a list songs
-* Logged in users can edit existing chirps
+* Logged in users can edit existing playlists
 ## 5. Search albums, artists, songs (3 days)
 * Implement search by all 3
 * Allow for multiple types of searches to be performed at once
