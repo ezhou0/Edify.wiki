@@ -71,6 +71,21 @@
 * add index for name
 * add index for author_id
 
+***
+### `Playlist Songs`
+***
+| Column name | Data type| Description |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| playlist_id| integer |not null, foreign key |
+| song_id | integer |not null, foreign key, index |
+| created_at | datetime	| not null |
+| updated_at | datetime	| not null |
+
+* add index for song_id
+* belongs to playlist
+* references song
+
 
 
 
