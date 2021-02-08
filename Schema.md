@@ -1,90 +1,96 @@
 # Postgres Database Schema
 
 ***
-### `Users`
+### `users`
 ***
-| Column name | Data type| Description |
+| column name | data type| description |
 | --- | --- | --- |
-| id | integer | not null, primary key |
-| email	| string |not null, unique |
-| session_token | string | not null, unique |
-| password_digest | string | not null |
-| created_at | datetime	| not null |
-| updated_at | datetime	| not null |
+| `id` | integer | not null, primary key |
+| `username`| string |not null, unique, indexed |
+| `email` | string |not null, unique, indexed |
+| `session_token` | string | not null, unique, indexed |
+| `password_digest` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
-
-* add index for email, unique true
+* add index for `:username`, `unique: true`
+* add index for `:email`, `unique: true`
 * add index for session token, unique true
 ***
-### `Artists`
+### `artists`
 ***
-| Column name | Data type| Description |
+| column name | data type| description |
 | --- | --- | --- |
-|id | integer | not null, primary key |
-| description | text | not null |
+|`id` | integer | not null, primary key |
+| `name` | string | not null, indexed|
+| `description` | text | not null |
 
-* has many Albums
-* has many Songs
+* add index for `:name`
 ***
-### `Song`
+### `song`
 ***
-| Column name | Data type| Description |
+| column name | data type| description |
 | --- | --- | --- |
-| id | integer | not null, primary key|
-| title	| string | not null, unique|
-| album_id | integer | not null, foreign key|
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| `id` | integer | not null, primary key|
+| `title` | string | not null, unique, indexed|
+| `album_id` | integer | not null, foreign key, indexed|
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
-* belongs to Album
-* belongs to Artist through Album
-* add index for artist_id
+* add index for `:title`
+* `:album_id` references `album`
+* add index for `:album_id`, `unique: true`
+
 ***
-### `Album`
+### `album`
 ***
-| Column name | Data type| Description |
+| column name | data type| description |
 | --- | --- | --- |
-| id |integer | not null, primary key |
-| artist_id |integer | not null, foreign key|
-| album_name | string | not null |
-| year | integer | not null |
-| description |text |not null |
-| created_at | datetime | not null|
-| updated_at | datetime | not null|
+| `id` |integer | not null, primary key |
+| `artist_id` |integer | not null, foreign key, indexed|
+| `album_name` | string | not null, indexed |
+| `year` | integer | not null |
+| `description` |text |not null |
+| `created_at` | datetime | not null|
+| `updated_at` | datetime | not null|
 
-* belongs to Artist
-* has many Songs
-* add index for album_name
+* `:artist_id` references `artist`
+* add index for `:artist_id`, `unique: true`
+* add index for `album_name`
 
 ***
-### `Playlists`
+### `playlists`
 ***
-| Column name | Data type| Description |
+| column name | data type| description |
 | --- | --- | --- |
-| id | integer | not null, primary key |
-| name	| string |not null |
-| author_id | string |not null, unique |
-| created_at | datetime	| not null |
-| updated_at | datetime	| not null |
+| `id` | integer | not null, primary key |
+| `name`	| string |not null, indexed |
+| `author_id` | string |not null, unique, indexed |
+| `created_at` | datetime	| not null |
+| `updated_at` | datetime	| not null |
 
 
-* add index for name
-* add index for author_id
+* add index for `:name`
+* `:author_id` references `:user`
+* add index for `:author_id`
 
 ***
-### `Playlist Songs`
+### `playlist_songs`
 ***
-| Column name | Data type| Description |
+| column name | data type| description |
 | --- | --- | --- |
-| id | integer | not null, primary key |
-| playlist_id| integer |not null, foreign key |
-| song_id | integer |not null, foreign key, index |
-| created_at | datetime	| not null |
-| updated_at | datetime	| not null |
+| `id` | integer | not null, primary key |
+| `playlist_id`| integer |not null, foreign key, indexed |
+| `song_id` | integer |not null, foreign key, indexed |
+| `created_at` | datetime	| not null |
+| `updated_at` | datetime	| not null |
 
-* add index for song_id
-* belongs to playlist
-* references song
+* `:song_id` references `song`
+* add index for `:song_id`, `unique: true`
+* `:playlist_id` references `playlist`
+* add index for `:playlist_id`, `unique: true`
+
+
 
 
 
