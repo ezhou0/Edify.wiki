@@ -1,28 +1,7 @@
     {  
       entities: {
 
-        playlists: {
-          1: {
-            id: 1,
-            name: "happy songs",
-            authorId: 11,
-            songs: [50,51]
-          },
-          2: {
-            id: 2,
-            body: "sad songs :(",
-            authorId: 25,
-            songs: [50,52,51]
-
-          },
-          3: {
-            id: 3,
-            body: "top hits whaddup",
-            authorId: 11,
-           songs: [51]
-          }
-        },
-        users: {
+      users: {
           11: {
             id: 11,
             username: "Jim McJim",       
@@ -31,8 +10,8 @@
             id: 25,
             username: "Bobby Blue"
           }
-        },
       },
+
       songs: {
           50: {
             id: 50,
@@ -49,8 +28,9 @@
             title: "know",
             albumId: 8,
           }
-        },
-        Album: {
+      }
+
+      albums: {
           6: {
             id: 6,
             albumName: "Unusual",
@@ -72,8 +52,9 @@
             yr: 2016
             description: "a chill vibe"
           }
-        },
-        Artist: {
+      },
+
+      artists: {
           999: {
             id: 999,
             name: "Marian Hill",
@@ -89,15 +70,44 @@
             name: "Syd",
             description: "an artist"
           }
-        },
+      },
+
+      playlists: {
+          1: {
+            id: 1,
+            name: "happy songs",
+            authorId: 11
+          },
+          2: {
+            id: 2,
+            body: "sad songs :(",
+            authorId: 25
+
+          },
+          3: {
+            id: 3,
+            body: "top hits whaddup",
+            authorId: 11
+          }
+      } 
+      playlistSongs: {
+          27: {
+            id: 27,
+            playlist_id: 1,
+            song_id: 50,
+      },
+          34: {
+          id: 34,
+          playlist_id: 1,
+          song_id: 51,
+      }
+    },
+      }
       ui: {
-        loading: true/false,
         modal: true/false
       },
       errors: {
-        login: ["Incorrect username/password combination"],
-        playlistCreation: ["Invalid name"]
-        searchBar: ["no matches"]
+        login: ["Incorrect username/password combination"]
       },
       session: { currentUserId: 25 }
     }
