@@ -2,7 +2,7 @@
 
 Edify, a Spotify clone, is a music listening application that allows users to create and share playlists, follow other users, and search for users, songs and playlists.
 
-## 1. Hosting on Heroku 
+## 1. Hosting on Heroku (1/2 day)
 ## 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
@@ -18,6 +18,11 @@ Edify, a Spotify clone, is a music listening application that allows users to cr
 ## 5. Search albums, artists, songs (3 days)
 * Implement search by all 3
 * Allow for multiple types of searches to be performed at once
-## 6. Follows (1 days)
+## 6. Song Play Bar (1 day)
+* plays song even through switching pages
+* persists on refresh
 * Logged in users can follow users/playlists/artists
-## 7. Production README 
+## 7. Production README
+**BONUS** 
+## 8. Follows (1 days)
+* Logged in users can follow users/playlists/artists
