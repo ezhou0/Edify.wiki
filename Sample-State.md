@@ -6,16 +6,20 @@
             id: 1,
             name: "happy songs",
             authorId: 11,
+            songs: [50,51]
           },
           2: {
             id: 2,
             body: "sad songs :(",
             authorId: 25,
+            songs: [50,52,51]
+
           },
           3: {
             id: 3,
             body: "top hits whaddup",
             authorId: 11,
+           songs: [51]
           }
         },
         users: {
