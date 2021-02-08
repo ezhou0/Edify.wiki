@@ -28,7 +28,7 @@
             title: "know",
             albumId: 8,
           }
-      }
+      },
 
       albums: {
           6: {
@@ -89,19 +89,20 @@
             body: "top hits whaddup",
             authorId: 11
           }
-      } 
+      },
+
       playlistSongs: {
           27: {
             id: 27,
             playlist_id: 1,
             song_id: 50,
-      },
+          },
           34: {
-          id: 34,
-          playlist_id: 1,
-          song_id: 51,
+            id: 34,
+            playlist_id: 1,
+            song_id: 51,
+          }
       }
-    },
       }
       ui: {
         modal: true/false
