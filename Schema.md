@@ -64,7 +64,6 @@
 | id | integer | not null, primary key |
 | name	| string |not null |
 | author_id | string |not null, unique |
-
 | created_at | datetime	| not null |
 | updated_at | datetime	| not null |
 
