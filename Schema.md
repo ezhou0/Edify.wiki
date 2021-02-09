@@ -71,7 +71,7 @@
 
 
 * add index for `name`
-* `author_id` references `:user`
+* `author_id` references `users`
 * add index for `author_id`
 
 ***
@@ -85,10 +85,10 @@
 | `created_at` | datetime	| not null |
 | `updated_at` | datetime	| not null |
 
-* `song_id` references `song`
+* `song_id` references `songs`
 * add index for `song_id`
-* `playlist_id` references `playlist`
-* add index for `playlist_id`, `unique: true`
+* `playlist_id` references `playlists`
+* add index for `playlist_id`
 
 
 
