@@ -1,7 +1,6 @@
-```javascript   
- {  
-      entities: {
-
+```javascript
+ { 
+   entities: {
       users: {
           11: {
             id: 11,
@@ -11,7 +10,7 @@
             id: 25,
             username: "Bobby Blue"
           }
-      },
+         },
 
       songs: {
           50: {
@@ -29,7 +28,7 @@
             title: "know",
             albumId: 8
           }
-      },
+         },
 
       albums: {
           6: {
@@ -110,7 +109,7 @@
             song_id: 51,
           }
       }
-      }
+      } 
       ui: {
         modal: true/false
       },
@@ -121,6 +120,5 @@
         currentUserId: 25,
         currentSongId: 51
       }
-    }
-
+   }
 ```
