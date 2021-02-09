@@ -39,7 +39,7 @@
 
 * add index for `title`
 * `album_id` references `albums`
-* add index for `album_id`, `unique: true`
+* add index for `album_id`
 
 ***
 ### `albums`
@@ -55,7 +55,7 @@
 | `updated_at` | datetime | not null|
 
 * `artist_id` references `artists`
-* add index for `artist_id`, `unique: true`
+* add index for `artist_id`
 * add index for `album_name`
 
 ***
