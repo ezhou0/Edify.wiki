@@ -37,6 +37,7 @@
             artistId: 999,
             yr: 2019
             description: "a strange song"
+            albumUrl: "albumcovers.com/index/1"
           },
           7: {
             id: 7,
@@ -44,6 +45,7 @@
             artistId: 998,
             yr: 2015
             description: "an international song"
+            albumUrl: "albumcovers.com/index/2"
           },
           8: {
             id: 8,
@@ -51,6 +53,7 @@
             artistId: 997,
             yr: 2016
             description: "a chill vibe"
+            albumUrl: "albumcovers.com/index/3"
           }
       },
 
@@ -59,16 +62,19 @@
             id: 999,
             name: "Marian Hill",
             description: "a singer"
+            artistUrl: "artistpictures.com/index/1"
           },
           998: {
             id: 7,
             name: "Lee Jin Ah, Gray",
             description: "a duo"
+            artistUrl: "artistpictures.com/index/1"
           },
           997: {
             id: 8,
             name: "Syd",
             description: "an artist"
+            artistUrl: "artistpictures.com/index/1"
           }
       },
 
