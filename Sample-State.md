@@ -4,7 +4,7 @@
       users: {
           11: {
             id: 11,
-            username: "Jim McJim",       
+            username: "Jim McJim"    
           },
           25: {
             id: 25,
@@ -16,17 +16,17 @@
           50: {
             id: 50,
             title: "no hesitation",
-            albumId: 6 Unusual
+            albumId: 6
           },
           51: {
             id: 51,
             title: "Run",
-            albumId: 7,
+            albumId: 7
           },
           52: {
             id: 3,
             title: "know",
-            albumId: 8,
+            albumId: 8
           }
       },
 
@@ -36,7 +36,7 @@
             albumName: "Unusual",
             artistId: 999,
             yr: 2019
-            description: "a strange song"
+            description: "a strange song",
             albumUrl: "albumcovers.com/index/1"
           },
           7: {
@@ -44,7 +44,7 @@
             albumName: "Run",
             artistId: 998,
             yr: 2015
-            description: "an international song"
+            description: "an international song",
             albumUrl: "albumcovers.com/index/2"
           },
           8: {
@@ -52,7 +52,7 @@
             albumName: "Stay",
             artistId: 997,
             yr: 2016
-            description: "a chill vibe"
+            description: "a chill vibe",
             albumUrl: "albumcovers.com/index/3"
           }
       },
@@ -61,19 +61,19 @@
           999: {
             id: 999,
             name: "Marian Hill",
-            description: "a singer"
+            description: "a singer",
             artistUrl: "artistpictures.com/index/1"
           },
           998: {
             id: 7,
             name: "Lee Jin Ah, Gray",
-            description: "a duo"
+            description: "a duo",
             artistUrl: "artistpictures.com/index/1"
           },
           997: {
             id: 8,
             name: "Syd",
-            description: "an artist"
+            description: "an artist",
             artistUrl: "artistpictures.com/index/1"
           }
       },
