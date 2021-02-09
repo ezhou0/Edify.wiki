@@ -13,8 +13,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* add index for `:username`, `unique: true`
-* add index for `:email`, `unique: true`
+* add index for `username`, `unique: true`
+* add index for `email`, `unique: true`
 * add index for session token, unique true
 ***
 ### `artists`
@@ -25,9 +25,9 @@
 | `name` | string | not null, indexed|
 | `description` | text | not null |
 
-* add index for `:name`
+* add index for `name`
 ***
-### `song`
+### `songs`
 ***
 | column name | data type| description |
 | --- | --- | --- |
@@ -37,12 +37,12 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* add index for `:title`
-* `:album_id` references `album`
-* add index for `:album_id`, `unique: true`
+* add index for `title`
+* `album_id` references `album`
+* add index for `album_id`, `unique: true`
 
 ***
-### `album`
+### `albums`
 ***
 | column name | data type| description |
 | --- | --- | --- |
@@ -54,8 +54,8 @@
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
 
-* `:artist_id` references `artist`
-* add index for `:artist_id`, `unique: true`
+* `artist_id` references `artist`
+* add index for `artist_id`, `unique: true`
 * add index for `album_name`
 
 ***
@@ -70,9 +70,9 @@
 | `updated_at` | datetime	| not null |
 
 
-* add index for `:name`
-* `:author_id` references `:user`
-* add index for `:author_id`
+* add index for `name`
+* `author_id` references `:user`
+* add index for `author_id`
 
 ***
 ### `playlist_songs`
@@ -85,10 +85,10 @@
 | `created_at` | datetime	| not null |
 | `updated_at` | datetime	| not null |
 
-* `:song_id` references `song`
-* add index for `:song_id`, `unique: true`
-* `:playlist_id` references `playlist`
-* add index for `:playlist_id`, `unique: true`
+* `song_id` references `song`
+* add index for `song_id`, `unique: true`
+* `playlist_id` references `playlist`
+* add index for `playlist_id`, `unique: true`
 
 
 
