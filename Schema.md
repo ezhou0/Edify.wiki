@@ -15,7 +15,7 @@
 
 * add index for `username`, `unique: true`
 * add index for `email`, `unique: true`
-* add index for session token, unique true
+* add index for `session_token`, `unique true`
 ***
 ### `artists`
 ***
@@ -38,7 +38,7 @@
 | `updated_at` | datetime | not null |
 
 * add index for `title`
-* `album_id` references `album`
+* `album_id` references `albums`
 * add index for `album_id`, `unique: true`
 
 ***
@@ -54,7 +54,7 @@
 | `created_at` | datetime | not null|
 | `updated_at` | datetime | not null|
 
-* `artist_id` references `artist`
+* `artist_id` references `artists`
 * add index for `artist_id`, `unique: true`
 * add index for `album_name`
 
