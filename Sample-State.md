@@ -35,7 +35,7 @@
             id: 6,
             albumName: "Unusual",
             artistId: 999,
-            yr: 2019
+            yr: 2019,
             description: "a strange song",
             albumUrl: "albumcovers.com/index/1"
           },
@@ -43,7 +43,7 @@
             id: 7,
             albumName: "Run",
             artistId: 998,
-            yr: 2015
+            yr: 2015,
             description: "an international song",
             albumUrl: "albumcovers.com/index/2"
           },
@@ -51,7 +51,7 @@
             id: 8,
             albumName: "Stay",
             artistId: 997,
-            yr: 2016
+            yr: 2016,
             description: "a chill vibe",
             albumUrl: "albumcovers.com/index/3"
           }
@@ -109,7 +109,7 @@
             song_id: 51,
           }
       }
-      } 
+      },
       ui: {
         modal: true/false
       },
