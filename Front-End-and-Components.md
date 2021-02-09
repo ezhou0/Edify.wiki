@@ -21,10 +21,6 @@
 * `/users/playlists/:playlistId` - show playlists
   * `PlaylistIndex`
     * `PlaylistIndexItem`
-* `/users/playlists/:playlistId/edit` - update playlist
-  * `PlaylistShow`
-    * `SongsIndex`
-      * `SongsIndexItem`
 * `/artists/:artistId` - artist profile
   * `ArtistShow`
 * `/albums/:albumId` - artist album
