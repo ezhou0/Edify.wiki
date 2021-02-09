@@ -86,7 +86,7 @@
 | `updated_at` | datetime	| not null |
 
 * `song_id` references `song`
-* add index for `song_id`, `unique: true`
+* add index for `song_id`
 * `playlist_id` references `playlist`
 * add index for `playlist_id`, `unique: true`
 
