@@ -6,4 +6,4 @@ Welcome to the Edify wiki!
 * [Sample State](https://github.com/ezhou0/Edify/wiki/Sample-State)
 * [Schema](https://github.com/ezhou0/Edify/wiki/Schema)
 * [Front End and Components](https://github.com/ezhou0/Edify/wiki/Front-End-and-Components)
-* [Backend](https://github.com/ezhou0/Edify/wiki/Backend)
+* [Backend-Routes](https://github.com/ezhou0/Edify/wiki/Backend)
