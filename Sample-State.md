@@ -68,13 +68,13 @@
             id: 7,
             name: "Lee Jin Ah, Gray",
             description: "a duo",
-            artistUrl: "artistpictures.com/index/1"
+            artistUrl: "artistpictures.com/index/2"
           },
           997: {
             id: 8,
             name: "Syd",
             description: "an artist",
-            artistUrl: "artistpictures.com/index/1"
+            artistUrl: "artistpictures.com/index/3"
           }
       },
 
