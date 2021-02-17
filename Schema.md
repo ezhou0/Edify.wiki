@@ -17,17 +17,17 @@
 * add index for `username`, `unique: true`
 * add index for `email`, `unique: true`
 * add index for `gender`, `unique: true`
-* add index for `session_token`, `unique true`
+* add index for `session_token`, `unique: true`
 ***
 ### `artists`
 ***
 | column name | data type| description |
 | --- | --- | --- |
 |`id` | integer | not null, primary key |
-| `name` | string | not null, indexed|
+| `name` | string | not null, unique, indexed|
 | `description` | text | not null |
 
-* add index for `name`
+* add index for `name`, `unique: true`
 ***
 ### `songs`
 ***
