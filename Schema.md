@@ -50,7 +50,7 @@
 | --- | --- | --- |
 | `id` |integer | not null, primary key |
 | `artist_id` |integer | not null, foreign key, indexed|
-| `album_name` | string | not null, indexed |
+| `name` | string | not null, indexed |
 | `year` | integer | not null |
 | `description` |text |not null |
 | `created_at` | datetime | not null|
@@ -58,7 +58,7 @@
 
 * `artist_id` references `artists`
 * add index for `artist_id`
-* add index for `album_name`
+* add index for `name`
 
 ***
 ### `playlists`
